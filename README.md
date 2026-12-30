@@ -1,0 +1,4 @@
+# ShopPilot AI registration demo
+Upload the extracted contents, including static and render.yaml, to a GitHub repository. Connect it as a Render Blueprint. The included React build runs from Flask. Use HTTPS. The Blueprint sets SHOPPILOT_ONLINE=1 and generates a private signing key.
+
+Use test accounts only. Email verification and password recovery are not configured. Each registered user has separate profile, review and alert state on top of the same sample sales. The shared demo login saves changes in the individual browser session only. Free Render storage resets on sleep, restart or redeploy, including registered accounts. For persistence attach a persistent disk to a compatible plan and set SHOPPILOT_DB to a writable path on the mount such as /var/data/store.sqlite3 before accepting registrations.
